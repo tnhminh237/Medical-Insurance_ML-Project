@@ -1,0 +1,21 @@
+{
+  "lower": 6250.435,
+  "upper": 12730.9996,
+  "labels": [
+    "Thấp",
+    "Trung bình",
+    "Cao"
+  ],
+  "unit": "USD",
+  "source": "Train",
+  "source_file": "data/medical_insurance_train.csv",
+  "quantiles": [
+    0.3333333333333333,
+    0.6666666666666666
+  ],
+  "boundary_rules": {
+    "Thấp": "charges <= lower",
+    "Trung bình": "lower < charges <= upper",
+    "Cao": "charges > upper"
+  }
+}
